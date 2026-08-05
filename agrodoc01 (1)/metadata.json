@@ -1,0 +1,6 @@
+{
+  "name": "AgroDocs - Exportación de Alelí a EE.UU.",
+  "description": "Sistema de gestión de etiquetas de exportación de Alelí a EE.UU., facturas comerciales y logística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
